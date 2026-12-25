@@ -2,6 +2,10 @@
 
 Thanks for helping keep this list useful. This repository is the community-maintained awesome list for [mcpservers.sh](https://mcpservers.sh).
 
+**Add our badge to any public page on your official website or docs domain (for example a docs page, an /mcp or integrations page, a partners or about page, or the footer; a GitHub README alone does not qualify) before opening your PR to get listed for free (Verified Fast-Track).** Make sure the badge is live before you submit, and include the live page URL in the PR description so we can verify it and merge right away.
+
+Standard community review stays open as a secondary path: established major vendors and open-source MCP servers with broad adoption, meaning 100 or more GitHub stars, can still submit without a badge.
+
 ## Scope
 
 Only actual Model Context Protocol servers are listed. MCP directories, registries, hosting platforms, and MCP builder tools are not MCP servers and are declined.
@@ -18,15 +22,15 @@ Only actual Model Context Protocol servers are listed. MCP directories, registri
 
 ## Review paths
 
-There are two review paths.
+There are two review paths. Verified Fast-Track comes first.
 
 | Path | Who it is for | Review |
 | --- | --- | --- |
-| **Standard community review** | Established major vendors and open-source MCP servers with broad adoption, meaning 100 or more GitHub stars | Free, reviewed in the normal queue |
-| **Verified badge path** | Newer or early-stage MCP servers with fewer than 100 GitHub stars | Fast-track review, inclusion, and Verified status on mcpservers.sh |
+| **Verified Fast-Track** (free, with badge) | Any submission, including newer and early-stage servers | Fast-track review, inclusion, and Verified status on mcpservers.sh |
+| **Standard community review** (secondary) | Established major vendors and open-source MCP servers with broad adoption, meaning 100 or more GitHub stars | Free, reviewed in the normal queue |
 
-- **Standard community review** is for established major vendors and open-source MCP servers with broad adoption, meaning 100 or more GitHub stars. No badge is needed for this path.
-- **Verified badge path (for newer and early-stage submissions):** Newer or early-stage MCP servers with fewer than 100 GitHub stars get fast-track review, inclusion, and Verified status by placing the monochrome **Listed on mcpservers.sh** badge on any public page on your project's official website or docs domain, for example a docs page, an /mcp or integrations page, a partners or about page, or the footer (not a GitHub README), and including the live URL of that page in the pull request or issue.
+- **Verified Fast-Track (free, with badge):** Newer or early-stage MCP servers with fewer than 100 GitHub stars get fast-track review, inclusion, and Verified status by placing the monochrome **Listed on mcpservers.sh** badge on any public page on your project's official website or docs domain, for example a docs page, an /mcp or integrations page, a partners or about page, or the footer (not a GitHub README), and including the live URL of that page in the pull request or issue.
+- **Standard community review (secondary)** is for established major vendors and open-source MCP servers with broad adoption, meaning 100 or more GitHub stars. No badge is needed for this path.
 
 The badge can go on any public page of your official website or docs domain.
 
@@ -48,6 +52,8 @@ The badge can go on any public page of your official website or docs domain.
 Prefer not to open a PR? Use the [submission form](https://github.com/mcpservers-sh/awesome-mcp-servers/issues/new?template=submit.yml) with the name, URL, category, and a one-line description. You can also submit directly on [mcpservers.sh](https://mcpservers.sh/submit).
 
 ## Verified badge
+
+Add the badge before opening your PR to get listed for free (Verified Fast-Track). Preview:
 
 Place the monochrome **Listed on mcpservers.sh** badge on any public page on your project's official website or docs domain, for example a docs page, an /mcp or integrations page, a partners or about page, or the footer. A GitHub README alone does not qualify for fast-track review or Verified status.
 

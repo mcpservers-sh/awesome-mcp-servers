@@ -7,6 +7,8 @@ body:
     attributes:
       value: |
         Thanks for contributing to the **mcpservers.sh** awesome list. Please fill in every required field. See CONTRIBUTING.md for the quality bar.
+
+        **Add our badge to any public page on your official website or docs domain (for example a docs page, an /mcp or integrations page, a partners or about page, or the footer; a GitHub README alone does not qualify) before submitting to get listed for free (Verified Fast-Track).** Make sure the badge is live before you submit, and include the live page URL in the Badge URL field so we can verify it and list you right away. Standard community review stays open as a secondary path: established major vendors and open-source MCP servers with broad adoption, meaning 100 or more GitHub stars, can still submit without a badge.
   - type: input
     id: name
     attributes:
@@ -48,8 +50,8 @@ body:
   - type: input
     id: badge_url
     attributes:
-      label: Badge URL (for fast-track review and Verified status)
-      description: Fast-track review and Verified status require the "Listed on mcpservers.sh" badge on any public page on your project's official website or docs domain, for example a docs page, an /mcp or integrations page, a partners or about page, or the footer (not a GitHub README). Leave blank only if the server qualifies for standard community review: established major vendors and open-source MCP servers with broad adoption, meaning 100 or more GitHub stars.
+      label: Badge URL (for Verified Fast-Track)
+      description: For Verified Fast-Track, add the badge before submitting. Fast-track review and Verified status require the "Listed on mcpservers.sh" badge on any public page on your project's official website or docs domain, for example a docs page, an /mcp or integrations page, a partners or about page, or the footer (not a GitHub README). Leave blank only if the server qualifies for standard community review: established major vendors and open-source MCP servers with broad adoption, meaning 100 or more GitHub stars.
       placeholder: https://example.com or https://example.com/docs
     validations:
       required: false

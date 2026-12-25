@@ -114,10 +114,14 @@ This list currently includes **30 MCP servers** across **8 categories**, mirrori
 
 ## Get Listed & Get the Verified Badge
 
+**Add our badge to any public page on your official website or docs domain (for example a docs page, an /mcp or integrations page, a partners or about page, or the footer; a GitHub README alone does not qualify) before opening your PR to get listed for free (Verified Fast-Track).** Make sure the badge is live before you submit, and include the live page URL in the PR description so we can verify it and merge right away.
+
+Standard community review stays open as a secondary path: established major vendors and open-source MCP servers with broad adoption, meaning 100 or more GitHub stars, can still submit without a badge.
+
 There are two review paths:
 
-- **Standard community review** is for established major vendors and open-source MCP servers with broad adoption, meaning 100 or more GitHub stars.
-- **Verified badge path (for newer and early-stage submissions):** Newer or early-stage MCP servers with fewer than 100 GitHub stars get fast-track review, inclusion, and Verified status by placing the monochrome **Listed on mcpservers.sh** badge on any public page on your project's official website or docs domain, for example a docs page, an /mcp or integrations page, a partners or about page, or the footer (not a GitHub README), and including the live URL of that page in the submission.
+- **Verified Fast-Track** (free, with badge) is open to every submission and is the path for newer and early-stage submissions. Newer or early-stage MCP servers with fewer than 100 GitHub stars get fast-track review, inclusion, and Verified status by placing the monochrome **Listed on mcpservers.sh** badge on any public page on your project's official website or docs domain, for example a docs page, an /mcp or integrations page, a partners or about page, or the footer (not a GitHub README), and including the live URL of that page in the submission.
+- **Standard community review** (secondary) is for established major vendors and open-source MCP servers with broad adoption, meaning 100 or more GitHub stars, which can submit without a badge.
 
 Only actual Model Context Protocol servers are listed. MCP directories, registries, hosting platforms, and MCP builder tools are not MCP servers and are declined.
 
