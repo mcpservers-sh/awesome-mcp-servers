@@ -100,6 +100,7 @@ This list currently includes **30 MCP servers** across **8 categories**, mirrori
 
 [Payments & Commerce on mcpservers.sh](https://mcpservers.sh/categories/payments-commerce)
 
+- [CorpusIQ](https://www.corpusiq.io/) - Connects 40+ business tools such as QuickBooks, Shopify, HubSpot and Google Analytics to AI assistants and returns source-cited answers. *(CorpusIQ; Remote (hosted))*
 - [Shopify Dev MCP Server](https://shopify.dev/docs/apps/build/devmcp) - Search Shopify API docs and introspect Admin GraphQL schemas accurately. *(Shopify; Local (Node))* [mcpservers.sh listing](https://mcpservers.sh/servers/shopify)
 - [Stripe MCP Server](https://github.com/stripe/agent-toolkit) - Search Stripe docs, inspect customers, subscriptions, and payment intents. *(Stripe; Local (Node))* [mcpservers.sh listing](https://mcpservers.sh/servers/stripe)
 
