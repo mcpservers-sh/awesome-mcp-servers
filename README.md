@@ -6,7 +6,8 @@
 
 <p align="center">
   A curated list of Model Context Protocol (MCP) servers, maintained alongside <a href="https://mcpservers.sh"><strong>mcpservers.sh</strong></a>.<br>
-  Browse and compare servers by category, runtime, and supported clients like Claude, Cursor, and VS Code on <a href="https://mcpservers.sh">mcpservers.sh</a>.
+  Find MCP servers that plug into today's AI agents and coding platforms, including Grok Bot, Claude Code, Cursor, Codex, Windsurf, Muse, T3 Code, ChatGPT, and Claude.<br>
+  Browse and compare them by category, runtime, and supported client on <a href="https://mcpservers.sh">mcpservers.sh</a>.
 </p>
 
 <p align="center">
