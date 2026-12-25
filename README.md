@@ -114,7 +114,12 @@ This list currently includes **30 MCP servers** across **8 categories**, mirrori
 
 ## Get Listed & Get the Verified Badge
 
-The standard free submission path stays open and does not require a badge. **Fast-track review and Verified status** require placing the monochrome **Listed on mcpservers.sh** badge on the project's official website or documentation page, such as the homepage footer or docs page. A GitHub README alone does not qualify for fast-track review or Verified status.
+There are two review paths:
+
+- **Standard community review** is for established major vendors and open-source MCP servers with broad adoption, meaning 100 or more GitHub stars.
+- **Verified badge path (for newer and early-stage submissions):** Newer or early-stage MCP servers with fewer than 100 GitHub stars get fast-track review, inclusion, and Verified status by placing the monochrome **Listed on mcpservers.sh** badge on any public page on your project's official website or docs domain, for example a docs page, an /mcp or integrations page, a partners or about page, or the footer (not a GitHub README), and including the live URL of that page in the submission.
+
+Only actual Model Context Protocol servers are listed. MCP directories, registries, hosting platforms, and MCP builder tools are not MCP servers and are declined.
 
 <p align="center">
   <a href="https://mcpservers.sh"><img src="badges/listed-light.svg" alt="MCPServers" width="154" height="38"></a>
@@ -141,7 +146,7 @@ The standard free submission path stays open and does not require a badge. **Fas
 </a>
 ```
 
-Replace the link with your own mcpservers.sh listing URL once your server is listed. See [CONTRIBUTING.md](CONTRIBUTING.md) for the full submission steps.
+Keep the badge linked to `https://mcpservers.sh`. See [CONTRIBUTING.md](CONTRIBUTING.md) for the full submission steps.
 
 ## Contributing
 

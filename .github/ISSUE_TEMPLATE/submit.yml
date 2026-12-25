@@ -49,7 +49,7 @@ body:
     id: badge_url
     attributes:
       label: Badge URL (for fast-track review and Verified status)
-      description: Fast-track review and Verified status require the "Listed on mcpservers.sh" badge on the project's official website or documentation page, such as the homepage footer or docs page. A GitHub README alone does not qualify. Leave blank for the standard free submission path.
+      description: Fast-track review and Verified status require the "Listed on mcpservers.sh" badge on any public page on your project's official website or docs domain, for example a docs page, an /mcp or integrations page, a partners or about page, or the footer (not a GitHub README). Leave blank only if the server qualifies for standard community review: established major vendors and open-source MCP servers with broad adoption, meaning 100 or more GitHub stars.
       placeholder: https://example.com or https://example.com/docs
     validations:
       required: false

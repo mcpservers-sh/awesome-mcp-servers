@@ -2,6 +2,10 @@
 
 Thanks for helping keep this list useful. This repository is the community-maintained awesome list for [mcpservers.sh](https://mcpservers.sh).
 
+## Scope
+
+Only actual Model Context Protocol servers are listed. MCP directories, registries, hosting platforms, and MCP builder tools are not MCP servers and are declined.
+
 ## Quality bar
 
 - The server implements the Model Context Protocol and is publicly available (open-source repository, official package, or hosted remote endpoint).
@@ -9,6 +13,22 @@ Thanks for helping keep this list useful. This repository is the community-maint
 - Official vendor servers and well-maintained community servers are both welcome.
 - One entry per server; no duplicates, affiliate links, URL shorteners, or tracking parameters.
 - Descriptions are one factual sentence in plain English.
+
+**Submissions are reviewed by a maintainer, and listing is not guaranteed.**
+
+## Review paths
+
+There are two review paths.
+
+| Path | Who it is for | Review |
+| --- | --- | --- |
+| **Standard community review** | Established major vendors and open-source MCP servers with broad adoption, meaning 100 or more GitHub stars | Free, reviewed in the normal queue |
+| **Verified badge path** | Newer or early-stage MCP servers with fewer than 100 GitHub stars | Fast-track review, inclusion, and Verified status on mcpservers.sh |
+
+- **Standard community review** is for established major vendors and open-source MCP servers with broad adoption, meaning 100 or more GitHub stars. No badge is needed for this path.
+- **Verified badge path (for newer and early-stage submissions):** Newer or early-stage MCP servers with fewer than 100 GitHub stars get fast-track review, inclusion, and Verified status by placing the monochrome **Listed on mcpservers.sh** badge on any public page on your project's official website or docs domain, for example a docs page, an /mcp or integrations page, a partners or about page, or the footer (not a GitHub README), and including the live URL of that page in the pull request or issue.
+
+The badge can go on any public page of your official website or docs domain.
 
 ## Add a server by pull request
 
@@ -19,16 +39,17 @@ Thanks for helping keep this list useful. This repository is the community-maint
    - [Name](https://example.com) - One factual sentence describing what it does.
    ```
 
+   Do not add an `mcpservers.sh` listing page link to a new entry. Listing pages can return 404 until the listing is published on mcpservers.sh, so maintainers add that link.
 3. Categories currently used: Developer Tools, Databases, Browser & Scraping, Cloud & DevOps, Productivity & Docs, Search & Web, AI & Memory, Payments & Commerce.
-4. Open a pull request using the PR template and complete the checklist.
+4. Open a pull request using the PR template and complete the checklist, including the official website or docs URL and, for the Verified badge path, the live badge page URL.
 
 ## Add a server by issue
 
 Prefer not to open a PR? Use the [submission form](https://github.com/mcpservers-sh/awesome-mcp-servers/issues/new?template=submit.yml) with the name, URL, category, and a one-line description. You can also submit directly on [mcpservers.sh](https://mcpservers.sh/submit).
 
-## Verified status and fast-track review
+## Verified badge
 
-The standard free submission path stays open and does not require a badge. **Fast-track review and Verified status** require placing the monochrome **Listed on mcpservers.sh** badge on the project's official website or documentation page, such as the homepage footer or docs page. A GitHub README alone does not qualify for fast-track review or Verified status.
+Place the monochrome **Listed on mcpservers.sh** badge on any public page on your project's official website or docs domain, for example a docs page, an /mcp or integrations page, a partners or about page, or the footer. A GitHub README alone does not qualify for fast-track review or Verified status.
 
 <p>
   <img src="badges/listed-light.svg" alt="MCPServers" width="154" height="38">
@@ -45,12 +66,18 @@ The standard free submission path stays open and does not require a badge. **Fas
 </a>
 ```
 
-After adding the badge to your official website or docs page, mention that page in your pull request or issue (or in the **Badge URL** field of the submission form).
+Keep the badge linked to `https://mcpservers.sh`. After adding the badge, include the live URL of the page that hosts it in your pull request or issue (or in the **Badge URL** field of the submission form).
+
+## Automated checks
+
+Maintainers run a read-only check (`scripts/validate_pr.py`). It confirms that new `README.md` entries follow the list format, that no new mcpservers.sh listing page links are added, that badge snippets keep linking to `https://mcpservers.sh`, and that no banned words are introduced.
 
 ## Review process
 
-- Maintainers check that links work, the server fits a category, and the description is accurate.
+- Maintainers check that links work, the server is in scope, it fits a category, and the description is accurate.
+- Submissions that are out of scope, such as directories or products that are not actual servers, are declined publicly with a short explanation and closed.
 - Entries with spam, dead links, or misleading descriptions are closed with a short explanation.
+- Verified listings are expected to keep the badge live on the submitted page.
 - Suggest corrections to existing entries the same way, by pull request or issue.
 
 ## Code of conduct
