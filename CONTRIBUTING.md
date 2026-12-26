@@ -2,9 +2,9 @@
 
 Thanks for helping keep this list useful. This repository is the community-maintained awesome list for [mcpservers.sh](https://mcpservers.sh).
 
-**Add our badge to any public page on your official website or docs domain (for example a docs page, an /mcp or integrations page, a partners or about page, or the footer; a GitHub README alone does not qualify) before opening your PR to get listed for free (Verified Fast-Track).** Make sure the badge is live before you submit, and include the live page URL in the PR description so we can verify it and merge right away.
+**Add our badge to any public page on your official website or docs domain (for example a docs page, an /mcp or integrations page, a partners or about page, or the footer; a GitHub README alone does not qualify) before opening your PR to get a faster, free review (Verified Fast-Track).** Make sure the badge is live before you submit, and include the live page URL in the PR description so we can check it.
 
-Standard community review stays open as a secondary path: established major vendors and open-source MCP servers with broad adoption, meaning 100 or more GitHub stars, can still submit without a badge.
+Standard community review stays open as a secondary path: established major vendors and open-source MCP servers with broad adoption, meaning 500 or more GitHub stars, can still submit without a badge.
 
 ## Scope
 
@@ -20,17 +20,33 @@ Only actual Model Context Protocol servers are listed. MCP directories, registri
 
 **Submissions are reviewed by a maintainer, and listing is not guaranteed.**
 
+Approved listings also get their own page on our website, with a direct, dofollow link to your website or project page.
+
+## Rules for new submissions
+
+These apply to new submissions, on top of the quality bar. Nothing already listed is removed because of them.
+
+1. **A real website on its own domain.** Temporary, preview or free hosting addresses (for example workers.dev, vercel.app, netlify.app or lovable.app) do not count. Two exceptions for open source: project docs on GitHub Pages or Read the Docs count, and so does any project with 100 or more GitHub stars.
+2. **A named person or company behind it,** with a contact that works.
+3. **A privacy policy,** if it has accounts or handles user data.
+4. **A clear licence,** if it is open source.
+5. **It works when we test it.** If it needs a login, we need a test account. Ask us how to send it, and never post a password in a public issue or pull request.
+6. **No crypto trading, wallet or token products,** unless they come from an established, named company.
+7. **No copies, thin wrappers or bulk submissions.**
+8. **The badge gets you a faster review, not automatic approval.** The page that shows it cannot be on a temporary or preview address.
+9. **Without the badge, it needs 500 or more GitHub stars,** or has to come from an established official vendor.
+
 ## Review paths
 
 There are two review paths. Verified Fast-Track comes first.
 
 | Path | Who it is for | Review |
 | --- | --- | --- |
-| **Verified Fast-Track** (free, with badge) | Any submission, including newer and early-stage servers | Fast-track review, inclusion, and Verified status on mcpservers.sh |
-| **Standard community review** (secondary) | Established major vendors and open-source MCP servers with broad adoption, meaning 100 or more GitHub stars | Free, reviewed in the normal queue |
+| **Verified Fast-Track** (free, with badge) | Any submission, including newer and early-stage servers | Faster review, and Verified status on mcpservers.sh once approved |
+| **Standard community review** (secondary) | Established major vendors and open-source MCP servers with broad adoption, meaning 500 or more GitHub stars | Free, reviewed in the normal queue |
 
-- **Verified Fast-Track (free, with badge):** Newer or early-stage MCP servers with fewer than 100 GitHub stars get fast-track review, inclusion, and Verified status by placing the monochrome **Listed on mcpservers.sh** badge on any public page on your project's official website or docs domain, for example a docs page, an /mcp or integrations page, a partners or about page, or the footer (not a GitHub README), and including the live URL of that page in the pull request or issue.
-- **Standard community review (secondary)** is for established major vendors and open-source MCP servers with broad adoption, meaning 100 or more GitHub stars. No badge is needed for this path.
+- **Verified Fast-Track (free, with badge):** Newer or early-stage MCP servers with fewer than 500 GitHub stars get a faster review, and Verified status once approved, by placing the monochrome **Listed on mcpservers.sh** badge on any public page on your project's official website or docs domain, for example a docs page, an /mcp or integrations page, a partners or about page, or the footer (not a GitHub README), and including the live URL of that page in the pull request or issue.
+- **Standard community review (secondary)** is for established major vendors and open-source MCP servers with broad adoption, meaning 500 or more GitHub stars. No badge is needed for this path.
 
 The badge can go on any public page of your official website or docs domain.
 
@@ -53,7 +69,7 @@ Prefer not to open a PR? Use the [submission form](https://github.com/mcpservers
 
 ## Verified badge
 
-Add the badge before opening your PR to get listed for free (Verified Fast-Track). Preview:
+Add the badge before opening your PR to get a faster, free review (Verified Fast-Track). Preview:
 
 Place the monochrome **Listed on mcpservers.sh** badge on any public page on your project's official website or docs domain, for example a docs page, an /mcp or integrations page, a partners or about page, or the footer. A GitHub README alone does not qualify for fast-track review or Verified status.
 
