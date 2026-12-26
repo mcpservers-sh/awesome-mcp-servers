@@ -88,6 +88,7 @@ This list currently includes **30 MCP servers** across **8 categories**, mirrori
 - [Brave Search MCP Server](https://github.com/brave/brave-search-mcp-server) - Fast, independent web, news, and local business search via the Brave Search API. *(Brave; Local (Node))* [mcpservers.sh listing](https://mcpservers.sh/servers/brave-search)
 - [Exa MCP Server](https://github.com/exa-labs/exa-mcp-server) - Neural web search, code context search, and company research for AI agents. *(Exa; Local (Node))* [mcpservers.sh listing](https://mcpservers.sh/servers/exa)
 - [Fetch MCP Server](https://github.com/modelcontextprotocol/servers/tree/main/src/fetch) - Fetch any public web page and convert HTML into clean, chunkable Markdown. *(Anthropic / MCP; Local (Python))* [mcpservers.sh listing](https://mcpservers.sh/servers/fetch)
+- [Leadsets MCP Server](https://github.com/leadsets/leadsets-mcp) - Search 250M+ people and 80M+ companies, enrich B2B records, and verify work emails from AI agents. *(Leadsets; Remote (hosted))*
 - [Tavily MCP Server](https://github.com/tavily-ai/tavily-mcp) - Real-time AI web search, multi-URL extraction, and site mapping. *(Tavily; Local (Node))* [mcpservers.sh listing](https://mcpservers.sh/servers/tavily)
 
 ## AI & Memory
