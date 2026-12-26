@@ -60,7 +60,7 @@ This list currently includes **30 MCP servers** across **8 categories**, mirrori
 [Browser & Scraping on mcpservers.sh](https://mcpservers.sh/categories/browser-scraping)
 
 - [Browserbase MCP Server](https://github.com/browserbase/mcp-server-browserbase) - Run cloud-hosted headless browser sessions with Stagehand automation. *(Browserbase; Local (Node))* [mcpservers.sh listing](https://mcpservers.sh/servers/browserbase)
-- [Firecrawl MCP Server](https://github.com/mendableai/firecrawl-mcp-server) - Scrape JS-rendered pages, crawl sitemaps, and extract structured JSON. *(Firecrawl; Local (Node))* [mcpservers.sh listing](https://mcpservers.sh/servers/firecrawl)
+- [Firecrawl MCP Server](https://github.com/firecrawl/firecrawl-mcp-server) - Search the web, scrape pages, crawl sites, extract structured data and query data providers through [Firecrawl Alexandria](https://alexandria.firecrawl.dev/). *(Firecrawl; Local (Node) & Remote (hosted))*
 - [Playwright MCP Server](https://github.com/microsoft/playwright-mcp) - Drive real Chromium, Firefox, or WebKit browsers via accessibility snapshots. *(Microsoft; Local (Node))* [mcpservers.sh listing](https://mcpservers.sh/servers/playwright)
 - [Puppeteer MCP Server](https://github.com/modelcontextprotocol/servers-archived/tree/main/src/puppeteer) - Automate headless Chrome, capture screenshots, and run page JavaScript. *(Anthropic / MCP; Local (Node))* [mcpservers.sh listing](https://mcpservers.sh/servers/puppeteer)
 
