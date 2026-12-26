@@ -94,6 +94,7 @@ This list currently includes **30 MCP servers** across **8 categories**, mirrori
 
 [AI & Memory on mcpservers.sh](https://mcpservers.sh/categories/ai-memory)
 
+- [MartLLM MCP Server](https://martllm.com/docs/mcp) - Search 1,400+ chat, image, video, speech and music models, quote a call's price before running it, then generate. *(MartLLM; Remote (hosted))*
 - [Memory MCP Server](https://github.com/modelcontextprotocol/servers/tree/main/src/memory) - Persistent local knowledge-graph memory across AI chat and coding sessions. *(Anthropic / MCP; Local (Node))* [mcpservers.sh listing](https://mcpservers.sh/servers/memory)
 - [Sequential Thinking MCP Server](https://github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking) - Structured, revisable step-by-step reasoning scratchpad for complex engineering tasks. *(Anthropic / MCP; Local (Node))* [mcpservers.sh listing](https://mcpservers.sh/servers/sequential-thinking)
 
