@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://mcpservers.sh"><img src="assets/logo.svg" alt="mcpservers.sh logo" width="80" height="80"></a>
+  <a href="https://mcpservers.sh"><img src="assets/logo.webp" alt="mcpservers.sh logo" width="112" height="112"></a>
 </p>
 
 <h1 align="center">Awesome MCP Servers</h1>
