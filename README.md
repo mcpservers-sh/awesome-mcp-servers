@@ -80,6 +80,7 @@ This list currently includes **30 MCP servers** across **8 categories**, mirrori
 - [HubSpot MCP Server](https://github.com/HubSpot/mcp-server) - Query CRM contacts, companies, deals, and engagement notes from your agent. *(HubSpot; Local (Node))* [mcpservers.sh listing](https://mcpservers.sh/servers/hubspot)
 - [Notion MCP Server](https://github.com/makenotion/notion-mcp-server) - Search Notion workspaces, read pages, and update structured databases. *(Notion; Remote (hosted))* [mcpservers.sh listing](https://mcpservers.sh/servers/notion)
 - [Slack MCP Server](https://github.com/modelcontextprotocol/servers-archived/tree/main/src/slack) - Read Slack channels, inspect threads, search workspace history, and post updates. *(MCP / Slack; Local (Node))* [mcpservers.sh listing](https://mcpservers.sh/servers/slack)
+- [Sofia MCP Server](https://docs.sofia-post.com/en/developers/mcp) - Draft and schedule social media posts, reuse images and compare engagement across connected accounts.
 
 ## Search & Web
 
