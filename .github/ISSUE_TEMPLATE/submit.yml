@@ -8,6 +8,8 @@ body:
       value: |
         Thanks for contributing to the **mcpservers.sh** awesome list. Please fill in every required field. See CONTRIBUTING.md for the quality bar.
 
+        This form is the fallback for people who prefer not to open a pull request. A pull request is the preferred way to submit: see [Add a server by pull request](https://github.com/mcpservers-sh/awesome-mcp-servers/blob/main/CONTRIBUTING.md#add-a-server-by-pull-request).
+
         **Add our badge to any public page on your official website or docs domain (for example a docs page, an /mcp or integrations page, a partners or about page, or the footer; a GitHub README alone does not qualify) before submitting to get a faster, free review (Verified Fast-Track).** Make sure the badge is live before you submit, and include the live page URL in the Badge URL field so we can check it. Standard community review stays open as a secondary path: established major vendors and open-source MCP servers with broad adoption, meaning 500 or more GitHub stars, can still submit without a badge.
   - type: input
     id: name

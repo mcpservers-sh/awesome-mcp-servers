@@ -129,7 +129,7 @@ Only actual Model Context Protocol servers are listed. MCP directories, registri
 
 Every new submission also has to meet [these rules](CONTRIBUTING.md#rules-for-new-submissions), such as a real website on its own domain and a named person or company behind it.
 
-Approved listings also get their own page on our website, with a direct, dofollow link to your website or project page.
+Approved listings also get their own page on our website, linking to your website or project page.
 
 <p align="center">
   <a href="https://mcpservers.sh"><img src="badges/listed-light.svg" alt="MCPServers" width="154" height="38"></a>
@@ -160,7 +160,9 @@ Keep the badge linked to `https://mcpservers.sh`. See [CONTRIBUTING.md](CONTRIBU
 
 ## Contributing
 
-Contributions are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md), then open a pull request or use the [submission form](https://github.com/mcpservers-sh/awesome-mcp-servers/issues/new?template=submit.yml).
+Contributions are welcome, and a pull request is the preferred way to submit. Read [CONTRIBUTING.md](CONTRIBUTING.md#add-a-server-by-pull-request), then [open a pull request](https://github.com/mcpservers-sh/awesome-mcp-servers/compare).
+
+Prefer not to open a PR? Use the [submission form](https://github.com/mcpservers-sh/awesome-mcp-servers/issues/new?template=submit.yml) instead.
 
 ## License
 
