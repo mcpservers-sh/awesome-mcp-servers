@@ -87,6 +87,7 @@ This list currently includes **30 MCP servers** across **8 categories**, mirrori
 [Search & Web on mcpservers.sh](https://mcpservers.sh/categories/search-web)
 
 - [Baywick Property Market](https://www.baywick.co.uk/developers/mcp/) - Look up sold house prices in England and Wales, compare postcode districts and budgets, and read the evidence behind a home estimate.
+- [NENE Video MCP](https://nene.video/can-claude-make-videos) - Zero-auth, read-only hosted MCP server for planning 60fps AI motion graphics storyboards, generating self-contained HTML/CSS/JS animation snippets, and previewing keyframes (3/hr per IP). *(NENE Video; Remote Streamable HTTP + MIT Node stdio bridge)*
 - [Brave Search MCP Server](https://github.com/brave/brave-search-mcp-server) - Fast, independent web, news, and local business search via the Brave Search API. *(Brave; Local (Node))* [mcpservers.sh listing](https://mcpservers.sh/servers/brave-search)
 - [Exa MCP Server](https://github.com/exa-labs/exa-mcp-server) - Neural web search, code context search, and company research for AI agents. *(Exa; Local (Node))* [mcpservers.sh listing](https://mcpservers.sh/servers/exa)
 - [Fetch MCP Server](https://github.com/modelcontextprotocol/servers/tree/main/src/fetch) - Fetch any public web page and convert HTML into clean, chunkable Markdown. *(Anthropic / MCP; Local (Python))* [mcpservers.sh listing](https://mcpservers.sh/servers/fetch)
