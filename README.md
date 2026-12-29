@@ -43,6 +43,7 @@ This list currently includes **30 MCP servers** across **8 categories**, mirrori
 - [Filesystem MCP Server](https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem) - Sandboxed local file read, write, search, and directory tree access. *(Anthropic / MCP; Local (Node))* [mcpservers.sh listing](https://mcpservers.sh/servers/filesystem)
 - [GitHub MCP Server](https://github.com/github/github-mcp-server) - Manage repositories, pull requests, issues, code search, and Actions workflows. *(GitHub; Remote (hosted))* [mcpservers.sh listing](https://mcpservers.sh/servers/github)
 - [Linear MCP Server](https://linear.app/docs/mcp) - Create, update, search, and triage Linear issues, cycles, and projects. *(Linear; Remote (hosted))* [mcpservers.sh listing](https://mcpservers.sh/servers/linear)
+- [NeoMundi Measurement](https://github.com/neomundi-io/neomundi-measurement-mcp) - Send an AI answer to NeoMundi and read back measured signals and the reasons for any missing ones. *(NeoMundi Recherche; Local (Node))* [mcpservers.sh listing](https://mcpservers.sh/servers/neomundi-measurement-mcp)
 - [Sentry MCP Server](https://github.com/getsentry/sentry-mcp) - Inspect production stack traces, recent releases, and error root causes. *(Sentry; Remote (hosted))* [mcpservers.sh listing](https://mcpservers.sh/servers/sentry)
 
 ## Databases
